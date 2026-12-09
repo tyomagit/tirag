@@ -26,8 +26,8 @@
 <meta name="twitter:image" content="https://tyomagit.github.io/tirag/images/og.jpg">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="preload" href="fonts/cormorant-cyrillic-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/golos-cyrillic-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/golos-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 <script>
 (function(){var d=document.documentElement;d.classList.add('js');var t='light';try{t=localStorage.getItem('tirag:theme')||'';if(t){try{t=JSON.parse(t);}catch(e){}}t=(t==='dark'||t==='light')?t:(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.dataset.theme=t;}catch(e){d.dataset.theme='light';}var m=document.querySelector('meta[name="theme-color"]');if(m){m.content=d.dataset.theme==='dark'?'#14120d':'#f2ece1';}})();
@@ -100,7 +100,7 @@
   <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.6" y="10.4" width="14.8" height="10" rx="1.4"/><path d="M8.2 10.4V7.6a3.8 3.8 0 0 1 7.6 0v2.8"/></symbol>
   <symbol id="i-card" viewBox="0 0 24 24"><rect x="2.8" y="5.6" width="18.4" height="12.8" rx="1.4"/><path d="M2.8 9.6h18.4M6.4 14.6h3.4"/></symbol>
   <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M20.6 4.2 2.9 11.1l5 1.7 1.7 5.6 2.8-3.4 4.4 3.2 3.8-14Z"/><path d="m7.9 12.8 8.1-6.2-5.3 8.4"/></symbol>
-  <symbol id="i-vk" viewBox="0 0 24 24"><path d="M3.6 8.2c.3 4.5 3.1 8.2 6.4 8.2h1.3v-3.1c.9 1.2 2 3.1 2 3.1h2.7s-1.2-3.2-2.5-4.3c1.3-1.1 2.4-2.9 2.4-2.9h-2.6s-.7 1.5-2 2.5V8.2H10v4.2C8.4 11.4 6.5 9.3 6.5 8.2H3.6Z"/></symbol>
+  <symbol id="i-vk" viewBox="0 0 24 24"><path d="M3.4 7.4 8.1 16.6l4.7-9.2"/><path d="M15.4 7.4v9.2"/><path d="M15.4 12.1 20.4 7.4"/><path d="M15.4 12.1 20.4 16.6"/></symbol>
   <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.9" r="1.1" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.8 13.5 9l6.2 1.5-6.2 1.5L12 18.2l-1.5-6.2L4.3 10.5 10.5 9 12 2.8Z"/></symbol>
   <symbol id="i-sort" viewBox="0 0 24 24"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></symbol>
@@ -182,46 +182,32 @@
 </div>
 <main id="main">
 <section class="hero">
-  <div class="container">
-    <div class="hero__grid">
-      <div class="hero__text" data-reveal>
-        <p class="eyebrow hero__eyebrow"><span class="num">с 2019 года</span> Москва · печать и оформление</p>
-        <h1 class="display">Репродукции картин,<br>которые <em>хочется рассматривать</em></h1>
-        <p class="lead hero__lead">Печатаем классическую живопись на хлопковой бумаге 250 г/м², вставляем в дубовые рамы и отправляем по России. Цвет сверяем с музейными файлами, каждый лист проверяем вручную.</p>
-        <div class="hero__actions">
-          <a class="btn" href="catalog.html">Смотреть каталог <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-          <a class="link-arrow" href="#collections">Коллекции</a>
-        </div>
-        <dl class="hero__stats">
-          <div class="hero__stat"><b>12</b><span>работ в каталоге</span></div>
-          <div class="hero__stat"><b>5</b><span>коллекций</span></div>
-          <div class="hero__stat"><b>1–2</b><span>дня на печать</span></div>
-        </dl>
+  <div class="container hero__grid">
+    <div class="hero__text" data-reveal>
+      <p class="eyebrow hero__eyebrow"><span class="num">01</span> Репродукции · Москва</p>
+      <h1 class="display">Картины,<br>которые живут<br>на стене</h1>
+      <p class="lead hero__lead">Печатаем классическую живопись на хлопковой бумаге 250 г/м², вставляем в дубовые рамы и отправляем по России. Цвет сверяем с музейными файлами, каждый лист проверяем вручную.</p>
+      <div class="hero__actions">
+        <a class="btn" href="catalog.html">Смотреть каталог <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        <a class="link-arrow" href="#collections">Коллекции</a>
       </div>
-      <div class="hero__art" data-reveal style="--d:.15s">
-        <a class="hero__frame" href="product-klimt-kiss.html" aria-label="Открыть репродукцию «Поцелуй» Густава Климта">
-          <img src="images/art/klimt-kiss.webp" alt="Репродукция картины «Поцелуй» — Густав Климт, 1908" width="1395" height="1400" fetchpriority="high">
-        </a>
-        <a class="hero__caption" href="product-klimt-kiss.html">
-          <span class="hero__caption-text">
-            <span class="hero__caption-label">Хит каталога</span>
-            <span class="hero__caption-title">Поцелуй</span>
-          </span>
-          <span class="hero__caption-price">от 2 990 ₽</span>
-          <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
-        </a>
-        <p class="hero__side-note">Густав Климт · 1908 · Галерея Бельведер</p>
-      </div>
+      <dl class="hero__stats">
+        <div class="hero__stat"><b>12</b><span>работ в каталоге</span></div>
+        <div class="hero__stat"><b>05</b><span>коллекций</span></div>
+        <div class="hero__stat"><b>1–2 дня</b><span>на печать</span></div>
+      </dl>
+    </div>
+    <div class="hero__media" data-reveal style="--d:.12s">
+      <a class="hero__image" href="product-vermeer-pearl.html" aria-label="Открыть репродукцию «Девушка с жемчужной серёжкой» Яна Вермеера">
+        <img src="images/art/vermeer-pearl.webp" alt="Репродукция картины «Девушка с жемчужной серёжкой» — Ян Вермеер, 1665" width="1183" height="1400" fetchpriority="high">
+      </a>
+      <a class="hero__caption" href="product-vermeer-pearl.html">
+        <span>Ян Вермеер · «Девушка с жемчужной серёжкой» · 1665</span>
+        <span class="hero__caption-price">от 2 790 ₽ <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+      </a>
     </div>
   </div>
 </section>
-
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <div class="marquee__group"><span class="marquee__item">Кацусика Хокусай</span><span class="marquee__item">Винсент ван Гог</span><span class="marquee__item">Густав Климт</span><span class="marquee__item">Эдвард Мунк</span><span class="marquee__item">Ян Вермеер</span><span class="marquee__item">Клод Моне</span><span class="marquee__item">Василий Кандинский</span><span class="marquee__item">Сандро Боттичелли</span><span class="marquee__item">Иван Айвазовский</span><span class="marquee__item">Архип Куинджи</span><span class="marquee__item">Михаил Врубель</span><span class="marquee__item">Валентин Серов</span></div>
-    <div class="marquee__group"><span class="marquee__item">Кацусика Хокусай</span><span class="marquee__item">Винсент ван Гог</span><span class="marquee__item">Густав Климт</span><span class="marquee__item">Эдвард Мунк</span><span class="marquee__item">Ян Вермеер</span><span class="marquee__item">Клод Моне</span><span class="marquee__item">Василий Кандинский</span><span class="marquee__item">Сандро Боттичелли</span><span class="marquee__item">Иван Айвазовский</span><span class="marquee__item">Архип Куинджи</span><span class="marquee__item">Михаил Врубель</span><span class="marquee__item">Валентин Серов</span></div>
-  </div>
-</div>
 
 <section class="section" id="collections">
   <div class="container">
@@ -233,42 +219,42 @@
       </div>
       <div class="section-head__aside"><a class="link-arrow" href="catalog.html">Все работы <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
     </div>
-    <div class="collections-grid"><a class="collection-card" href="catalog.html?collection=silence" data-reveal style="--d:0.00s">
-  <span class="collection-card__media"><img src="images/art/monet-water-lilies.webp" alt="Коллекция «Тишина и свет»: «Кувшинки» — Клод Моне, 1906" loading="lazy" decoding="async"></span>
-  <span class="collection-card__shade" aria-hidden="true"></span>
-  <span class="collection-card__count">3 работы</span>
-  <span class="collection-card__title">Тишина и свет</span>
-  <span class="collection-card__desc">Ночное небо, вода и лунный свет: Ван Гог, Моне и Куинджи — три способа смотреть на свет.</span>
-  <span class="collection-card__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
-</a><a class="collection-card" href="catalog.html?collection=color-form" data-reveal style="--d:0.06s">
-  <span class="collection-card__media"><img src="images/art/kandinsky-composition.webp" alt="Коллекция «Цвет и форма»: «Композиция VII» — Василий Кандинский, 1913" loading="lazy" decoding="async"></span>
-  <span class="collection-card__shade" aria-hidden="true"></span>
-  <span class="collection-card__count">2 работы</span>
-  <span class="collection-card__title">Цвет и форма</span>
-  <span class="collection-card__desc">От экспрессионизма к абстракции: Мунк и Кандинский — цвет, линия и чистая форма.</span>
-  <span class="collection-card__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
-</a><a class="collection-card" href="catalog.html?collection=russian" data-reveal style="--d:0.12s">
-  <span class="collection-card__media"><img src="images/art/aivazovsky-wave.webp" alt="Коллекция «Русская живопись»: «Девятый вал» — Иван Айвазовский, 1850" loading="lazy" decoding="async"></span>
-  <span class="collection-card__shade" aria-hidden="true"></span>
-  <span class="collection-card__count">3 работы</span>
-  <span class="collection-card__title">Русская живопись</span>
-  <span class="collection-card__desc">Море Айвазовского, Врубель и Серов — три взгляда на XIX век.</span>
-  <span class="collection-card__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
-</a><a class="collection-card" href="catalog.html?collection=great-names" data-reveal style="--d:0.18s">
-  <span class="collection-card__media"><img src="images/art/klimt-kiss.webp" alt="Коллекция «Великие имена»: «Поцелуй» — Густав Климт, 1908" loading="lazy" decoding="async"></span>
-  <span class="collection-card__shade" aria-hidden="true"></span>
-  <span class="collection-card__count">3 работы</span>
-  <span class="collection-card__title">Великие имена</span>
-  <span class="collection-card__desc">Климт, Вермеер и Боттичелли — работы, с которых начинают домашнюю коллекцию.</span>
-  <span class="collection-card__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
-</a><a class="collection-card" href="catalog.html?collection=east" data-reveal style="--d:0.24s">
-  <span class="collection-card__media"><img src="images/art/hokusai-wave.webp" alt="Коллекция «Восток»: «Большая волна в Канагаве» — Кацусика Хокусай, 1831" loading="lazy" decoding="async"></span>
-  <span class="collection-card__shade" aria-hidden="true"></span>
-  <span class="collection-card__count">1 работа</span>
-  <span class="collection-card__title">Восток</span>
-  <span class="collection-card__desc">Японская гравюра Хокусая: волна, ритм и пустое пространство.</span>
-  <span class="collection-card__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
-</a></div>
+    <ul class="collections-list"><li><a class="collection-row" href="catalog.html?collection=silence">
+  <span class="collection-row__num">01</span>
+  <span class="collection-row__title">Тишина и свет</span>
+  <span class="collection-row__desc">Ночное небо, вода и лунный свет: Ван Гог, Моне и Куинджи — три способа смотреть на свет.</span>
+  <span class="collection-row__count">3 работы</span>
+  <span class="collection-row__media"><img src="images/art/monet-water-lilies.webp" alt="Коллекция «Тишина и свет»: «Кувшинки» — Клод Моне, 1906" loading="lazy" decoding="async"></span>
+  <span class="collection-row__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+</a></li><li><a class="collection-row" href="catalog.html?collection=color-form">
+  <span class="collection-row__num">02</span>
+  <span class="collection-row__title">Цвет и форма</span>
+  <span class="collection-row__desc">От экспрессионизма к абстракции: Мунк и Кандинский — цвет, линия и чистая форма.</span>
+  <span class="collection-row__count">2 работы</span>
+  <span class="collection-row__media"><img src="images/art/kandinsky-composition.webp" alt="Коллекция «Цвет и форма»: «Композиция VII» — Василий Кандинский, 1913" loading="lazy" decoding="async"></span>
+  <span class="collection-row__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+</a></li><li><a class="collection-row" href="catalog.html?collection=russian">
+  <span class="collection-row__num">03</span>
+  <span class="collection-row__title">Русская живопись</span>
+  <span class="collection-row__desc">Море Айвазовского, Врубель и Серов — три взгляда на XIX век.</span>
+  <span class="collection-row__count">3 работы</span>
+  <span class="collection-row__media"><img src="images/art/aivazovsky-wave.webp" alt="Коллекция «Русская живопись»: «Девятый вал» — Иван Айвазовский, 1850" loading="lazy" decoding="async"></span>
+  <span class="collection-row__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+</a></li><li><a class="collection-row" href="catalog.html?collection=great-names">
+  <span class="collection-row__num">04</span>
+  <span class="collection-row__title">Великие имена</span>
+  <span class="collection-row__desc">Климт, Вермеер и Боттичелли — работы, с которых начинают домашнюю коллекцию.</span>
+  <span class="collection-row__count">3 работы</span>
+  <span class="collection-row__media"><img src="images/art/klimt-kiss.webp" alt="Коллекция «Великие имена»: «Поцелуй» — Густав Климт, 1908" loading="lazy" decoding="async"></span>
+  <span class="collection-row__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+</a></li><li><a class="collection-row" href="catalog.html?collection=east">
+  <span class="collection-row__num">05</span>
+  <span class="collection-row__title">Восток</span>
+  <span class="collection-row__desc">Японская гравюра Хокусая: волна, ритм и пустое пространство.</span>
+  <span class="collection-row__count">1 работа</span>
+  <span class="collection-row__media"><img src="images/art/hokusai-wave.webp" alt="Коллекция «Восток»: «Большая волна в Канагаве» — Кацусика Хокусай, 1831" loading="lazy" decoding="async"></span>
+  <span class="collection-row__arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+</a></li></ul>
   </div>
 </section>
 
