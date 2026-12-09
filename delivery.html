@@ -69,6 +69,8 @@
   <symbol id="i-vk" viewBox="0 0 24 24"><path d="M3.4 7.4 8.1 16.6l4.7-9.2"/><path d="M15.4 7.4v9.2"/><path d="M15.4 12.1 20.4 7.4"/><path d="M15.4 12.1 20.4 16.6"/></symbol>
   <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.9" r="1.1" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m5.5 14.5 6.5-6.5 6.5 6.5"/></symbol>
+  <symbol id="i-metro" viewBox="0 0 24 24"><path d="M5.4 18.2V6.4l6.6 7.1 6.6-7.1v11.8"/><path d="M3.8 20.6h16.4"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2.6" y="6.8" width="18.8" height="10.4" rx="1.4"/><circle cx="12" cy="12" r="2.3"/><path d="M6.2 10.4v3.2M17.8 10.4v3.2"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.3"/><path d="M12 7.1V12l3.3 2"/></symbol>
   <symbol id="i-sbp" viewBox="0 0 98 120"><g stroke="none" stroke-width="0"><path d="M0 26.12l14.532 25.975v15.844L.017 93.863 0 26.12z" fill="#5B57A2" stroke="none"/><path d="M55.797 42.643l13.617-8.346 27.868-.026-41.485 25.414V42.643z" fill="#D90751" stroke="none"/><path d="M55.72 25.967l.077 34.39-14.566-8.95V0l14.49 25.967z" fill="#FAB718" stroke="none"/><path d="M97.282 34.271l-27.869.026-13.693-8.33L41.231 0l56.05 34.271z" fill="#ED6F26" stroke="none"/><path d="M55.797 94.007V77.322l-14.566-8.78.008 51.458 14.558-25.993z" fill="#63B22F" stroke="none"/><path d="M69.38 85.737L14.531 52.095 0 26.12l97.223 59.583-27.844.034z" fill="#1487C9" stroke="none"/><path d="M41.24 120l14.556-25.993 13.583-8.27 27.843-.034L41.24 120z" fill="#017F36" stroke="none"/><path d="M.017 93.863l41.333-25.32-13.896-8.526-12.922 7.922L.017 93.863z" fill="#984995" stroke="none"/></g></symbol>
   <symbol id="i-logomark" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.4"/><path d="M10 1.6v3M10 15.4v3M1.6 10h3M15.4 10h3"/><circle cx="10" cy="10" r="1.05" fill="currentColor" stroke="none"/></symbol>
@@ -136,8 +138,9 @@
     <a href="favorites.html"><span>Избранное</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
   </nav>
   <div class="mobile-menu__foot">
-    <a class="mobile-menu__phone" href="tel:+74951234567">+7 495 123-45-67</a>
-    <p>Москва, Нижняя Сыромятническая, 10, стр. 9 · ежедневно 11:00–21:00</p>
+    <a class="mobile-menu__phone footer-line" href="tel:+74951234567"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>+7 495 123-45-67</span></a>
+    <p class="mobile-menu__address footer-line"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Москва, Нижняя Сыромятническая, 10, стр. 9</span></p>
+    <p class="mobile-menu__hours footer-line"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Ежедневно 11:00–21:00</span></p>
     <button class="mobile-menu__theme" type="button" data-theme-toggle aria-label="Переключить тему">
       <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
       <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
@@ -241,21 +244,25 @@
     <ol class="delivery-process__list" data-reveal>
       <li class="delivery-process__step">
         <span class="delivery-process__num">01</span>
+        <svg class="icon delivery-process__icon" aria-hidden="true"><use href="#i-check"/></svg>
         <h3>Подтверждаем заказ</h3>
         <p>Проверяем наличие и согласуем доставку. Обычно это занимает не больше рабочего дня.</p>
       </li>
       <li class="delivery-process__step">
         <span class="delivery-process__num">02</span>
+        <svg class="icon delivery-process__icon" aria-hidden="true"><use href="#i-frame"/></svg>
         <h3>Печатаем и собираем</h3>
         <p>Печатаем лист, сверяем с пробой и оформляем в выбранную раму.</p>
       </li>
       <li class="delivery-process__step">
         <span class="delivery-process__num">03</span>
+        <svg class="icon delivery-process__icon" aria-hidden="true"><use href="#i-shield"/></svg>
         <h3>Проверяем и упаковываем</h3>
         <p>Смотрим поверхность на просвет, защищаем углы и кладём подвес.</p>
       </li>
       <li class="delivery-process__step">
         <span class="delivery-process__num">04</span>
+        <svg class="icon delivery-process__icon" aria-hidden="true"><use href="#i-truck"/></svg>
         <h3>Передаём в доставку</h3>
         <p>Курьер или СДЭК забирает заказ, трек-номер приходит на почту.</p>
       </li>
@@ -424,9 +431,12 @@
       </nav>
       <div class="footer-col footer-col--contacts">
         <h2 class="footer-col__title">Связь</h2>
-        <a class="footer-phone" href="tel:+74951234567">+7 495 123-45-67</a>
-        <a class="footer-mail" href="mailto:hello@tirag.ru">hello@tirag.ru</a>
-        <p class="footer-address">Москва, Нижняя Сыромятническая, 10, стр. 9<br><span class="footer-hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Ежедневно 11:00–21:00</span></p>
+        <a class="footer-phone footer-line" href="tel:+74951234567"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>+7 495 123-45-67</span></a>
+        <a class="footer-mail footer-line" href="mailto:hello@tirag.ru"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>hello@tirag.ru</span></a>
+        <p class="footer-address">
+          <span class="footer-line"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Москва, Нижняя Сыромятническая, 10, стр. 9</span></span>
+          <span class="footer-line"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Ежедневно 11:00–21:00</span></span>
+        </p>
       </div>
     </div>
     <div class="footer-wordmark" aria-hidden="true">ТИРАЖ</div>
