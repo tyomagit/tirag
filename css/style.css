@@ -3620,3 +3620,14 @@ html.js [data-reveal] { opacity: 1 !important; transform: none !important; trans
 @media (max-width: 760px) {
   .print-band__grid { grid-template-columns: 1fr; gap: 24px; }
 }
+
+/* ---------- Логотип: регистрационный знак ---------- */
+.logo { display: inline-flex; align-items: center; gap: 9px; }
+.logo__mark { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; background: none; border-radius: 0; flex: none; }
+.logo__mark .logo-icon { width: 20px; height: 20px; stroke-width: 1.4; color: var(--ink); }
+.logo--footer { gap: 8px; }
+.logo--footer .logo__mark, .logo--footer .logo__mark .logo-icon { width: 18px; height: 18px; }
+@media (max-width: 540px) {
+  .logo { gap: 7px; }
+  .logo__mark, .logo__mark .logo-icon { width: 18px; height: 18px; }
+}
