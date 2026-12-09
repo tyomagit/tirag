@@ -3661,3 +3661,6 @@ html[data-theme="dark"] .to-top:hover { color: #1d1d1f; }
   .to-top { width: 48px; height: 48px; }
   .to-top .icon { width: 18px; height: 18px; }
 }
+
+/* ---------- Иконка СБП в способах оплаты ---------- */
+.delivery-payment__icon--sbp .icon { width: 22px; height: 26px; }
