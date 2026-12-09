@@ -53,7 +53,7 @@
 ## Стек
 
 - HTML5, CSS3 (кастомные свойства, Grid, Flexbox, `color-mix`), vanilla JavaScript без фреймворков и зависимостей.
-- Шрифты Google Fonts: **Cormorant Garamond** для заголовков и **Manrope** для интерфейса.
+- Шрифты **Cormorant Garamond** и **Manrope** подключены локально (woff2) — без внешних CDN и лишних запросов.
 - `localStorage` для корзины, избранного, промокода, темы, отзывов и заказов.
 - Хостинг: **GitHub Pages**, ветка `main`, корень репозитория.
 
@@ -74,6 +74,7 @@
 │   ├── cart.js                  # корзина и промокоды
 │   ├── checkout.js              # оформление заказа
 │   └── favorites.js             # избранное
+├── fonts/                       # Cormorant Garamond и Manrope (woff2)
 ├── images/
 │   ├── art/                     # репродукции и фрагменты (WebP)
 │   ├── og/                      # Open Graph-обложки
