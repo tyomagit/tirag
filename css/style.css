@@ -1453,9 +1453,11 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
   font-style: italic;
   color: var(--accent);
 }
-.page-head--info .page-head__row > :first-child {
-  flex: 1 1 0%;
-  min-width: 0;
+@media (min-width: 761px) {
+  .page-head--info .page-head__row > :first-child {
+    flex: 1 1 0%;
+    min-width: 0;
+  }
 }
 .page-head--info .page-head__aside { flex: 0 0 auto; }
 
@@ -2027,7 +2029,6 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
 }
 
 /* ---------- Contacts: info cards ---------- */
-.contacts-info__cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .contacts-info__card .icon { color: var(--ink); }
 .contacts-info__card:hover .icon { color: var(--accent); }
 .info-card .contacts-info__value {
@@ -2156,7 +2157,8 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
 .contacts-form .contact-grid { align-items: start; }
 .contacts-form .contact-form__note { max-width: 30ch; font-size: 11px; }
 .contact-form__success[hidden] { display: none; }
-.contact-form__success:not([hidden]) { display: flex; }
+.contact-form__success:not([hidden]),
+.contact-form__success.is-visible { display: flex; }
 
 /* ---------- Contacts: requisites ---------- */
 .contacts-requisites {
@@ -2287,7 +2289,6 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
    ========================================================================== */
 
 @media (max-width: 1080px) {
-  .contacts-info__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-story__grid { gap: clamp(28px, 4vw, 54px); }
 }
 
@@ -2328,20 +2329,9 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
 }
 
 @media (max-width: 900px) {
-  .about-numbers .editorial__grid { grid-template-columns: minmax(0, 1fr); }
-  .about-numbers .editorial__art { justify-self: start; width: 100%; max-width: 520px; }
-  .about-production .steps { grid-template-columns: minmax(0, 1fr); }
-  .about-production .step {
-    padding: 26px 0 28px;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-  .about-production .step + .step { padding-left: 0; }
-  .about-production .step:last-child { border-bottom: 0; }
   .about-numbers__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-production__list li,
   .contacts-showroom__fact { grid-template-columns: 104px minmax(0, 1fr); }
-  .contact-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 720px) {
@@ -2368,15 +2358,6 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
 @media (max-width: 640px) {
   .about-values__grid { grid-template-columns: minmax(0, 1fr); }
   .about-values__card:last-child { grid-column: auto; }
-  .contacts-info__cards { grid-template-columns: minmax(0, 1fr); }
-  .contact-form { grid-template-columns: minmax(0, 1fr); }
-  .contact-form .field,
-  .contact-form .field--full,
-  .contact-form__submit,
-  .contact-form__success { grid-column: 1 / -1; }
-  .contact-form__submit { flex-direction: column; align-items: flex-start; }
-  .contact-form__submit .btn { width: 100%; }
-  .contact-form__note { max-width: 100%; }
   .about-cta__actions .btn,
   .delivery-cta__actions .btn { width: 100%; }
   .about-cta__actions,

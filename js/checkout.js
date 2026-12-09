@@ -18,7 +18,7 @@
     var free = UI.data.site.freeShipping || 5000;
     if (method === 'pickup') return 0;
     if (sub >= free) return 0;
-    return method === 'cdek' ? 590 : 390;
+    return method === 'cdek' ? 490 : 390;
   }
 
   function renderSummary() {
@@ -115,7 +115,7 @@
     var numEl = document.querySelector('[data-order-number]');
     if (numEl) numEl.textContent = number;
     var textEl = document.querySelector('[data-success-text]');
-    if (textEl && data.email) textEl.textContent = 'Подтверждение отправлено на ' + data.email + '. Менеджер свяжется с вами в течение рабочего дня, чтобы согласовать доставку.';
+    if (textEl && data.email) textEl.textContent = 'Заказ сохранён. Менеджер свяжется с вами в течение рабочего дня, чтобы согласовать доставку.';
     page.style.display = 'none';
     if (summary) summary.style.display = 'none';
     if (successEl) {
