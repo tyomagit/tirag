@@ -3664,3 +3664,7 @@ html[data-theme="dark"] .to-top:hover { color: #1d1d1f; }
 
 /* ---------- Иконка СБП в способах оплаты ---------- */
 .delivery-payment__icon--sbp .icon { width: 22px; height: 26px; }
+
+/* ---------- Часы работы в подвале ---------- */
+.footer-hours { display: inline-flex; align-items: center; gap: 6px; }
+.footer-hours .icon { width: 13px; height: 13px; color: var(--muted); flex: none; }
