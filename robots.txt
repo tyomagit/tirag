@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tyomagit.github.io/tirag/sitemap.xml
