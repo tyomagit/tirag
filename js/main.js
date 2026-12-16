@@ -306,7 +306,7 @@
       '<div class="product-card__visual" style="--tone:' + (p.tone || '#d8cbb6') + '">' + badge +
       '<button class="product-card__fav' + (isFav(p.slug) ? ' is-active' : '') + '" type="button" data-fav="' + p.slug + '" aria-label="Добавить «' + esc(p.title) + '» в избранное" aria-pressed="' + (isFav(p.slug) ? 'true' : 'false') + '">' + icon('heart') + '</button>' +
       '<a class="product-card__frame" href="' + p.url + '" aria-label="Открыть страницу работы: ' + esc(p.title) + ', ' + esc(p.artist) + '">' +
-      '<img src="' + p.image + '" alt="' + esc(p.alt) + '" loading="lazy" decoding="async"></a>' +
+      '<img src="' + p.image + '" srcset="' + p.image.replace('.webp', '-480.webp') + ' 480w, ' + p.image.replace('.webp', '-800.webp') + ' 800w, ' + p.image + ' ' + p.width + 'w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw" alt="' + esc(p.alt) + '" loading="lazy" decoding="async"></a>' +
       '<button class="product-card__quick" type="button" data-quick-view="' + p.slug + '">Быстрый просмотр</button></div>' +
       '<div class="product-card__info"><p class="product-card__meta">' + esc(p.artist) + ' · ' + esc(p.year) + '</p>' +
       '<h2 class="product-card__title"><a href="' + p.url + '">' + esc(p.title) + '</a></h2>' +

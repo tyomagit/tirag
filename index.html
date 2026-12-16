@@ -29,6 +29,7 @@
 <link rel="preload" href="fonts/golos-cyrillic-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/golos-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
 <script>
 (function(){var d=document.documentElement;d.classList.add('js');var t='light';try{t=localStorage.getItem('tirag:theme')||'';if(t){try{t=JSON.parse(t);}catch(e){}}t=(t==='dark'||t==='light')?t:(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.dataset.theme=t;}catch(e){d.dataset.theme='light';}var m=document.querySelector('meta[name="theme-color"]');if(m){m.content=d.dataset.theme==='dark'?'#14120d':'#f2ece1';}})();
 </script>
@@ -200,7 +201,7 @@
     </div>
     <div class="hero__media">
       <a class="hero__image" href="product-vermeer-pearl.html" aria-label="Открыть репродукцию «Девушка с жемчужной серёжкой» Яна Вермеера">
-        <img src="images/art/vermeer-pearl.webp" alt="Репродукция картины «Девушка с жемчужной серёжкой» — Ян Вермеер, 1665" width="1183" height="1400" fetchpriority="high">
+        <img src="images/art/vermeer-pearl.webp" alt="Репродукция картины «Девушка с жемчужной серёжкой» — Ян Вермеер, 1665" width="1183" height="1400" fetchpriority="high" srcset="images/art/vermeer-pearl-480.webp 480w, images/art/vermeer-pearl-800.webp 800w, images/art/vermeer-pearl.webp 1183w" sizes="(max-width: 980px) 100vw, 46vw">
       </a>
       <a class="hero__caption" href="product-vermeer-pearl.html">
         <span>«Девушка с жемчужной серёжкой». Ян Вермеер, 1665</span>
@@ -217,23 +218,23 @@
       <a class="link-arrow" href="catalog.html">Все работы</a>
     </div>
     <div class="collection-tiles"><a class="collection-tile" href="catalog.html?collection=silence">
-  <span class="collection-tile__media"><img src="images/art/monet-water-lilies.webp" alt="Коллекция «Тишина и свет»: «Кувшинки» — Клод Моне, 1906" loading="lazy" decoding="async"></span>
+  <span class="collection-tile__media"><img src="images/art/monet-water-lilies.webp" alt="Коллекция «Тишина и свет»: «Кувшинки» — Клод Моне, 1906" loading="lazy" decoding="async" srcset="images/art/monet-water-lilies-480.webp 480w, images/art/monet-water-lilies-800.webp 800w, images/art/monet-water-lilies.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw"></span>
   <span class="collection-tile__title">Тишина и свет</span>
   <span class="collection-tile__count">3 работы</span>
 </a><a class="collection-tile" href="catalog.html?collection=color-form">
-  <span class="collection-tile__media"><img src="images/art/kandinsky-composition.webp" alt="Коллекция «Цвет и форма»: «Композиция VII» — Василий Кандинский, 1913" loading="lazy" decoding="async"></span>
+  <span class="collection-tile__media"><img src="images/art/kandinsky-composition.webp" alt="Коллекция «Цвет и форма»: «Композиция VII» — Василий Кандинский, 1913" loading="lazy" decoding="async" srcset="images/art/kandinsky-composition-480.webp 480w, images/art/kandinsky-composition-800.webp 800w, images/art/kandinsky-composition.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw"></span>
   <span class="collection-tile__title">Цвет и форма</span>
   <span class="collection-tile__count">2 работы</span>
 </a><a class="collection-tile" href="catalog.html?collection=russian">
-  <span class="collection-tile__media"><img src="images/art/aivazovsky-wave.webp" alt="Коллекция «Русская живопись»: «Девятый вал» — Иван Айвазовский, 1850" loading="lazy" decoding="async"></span>
+  <span class="collection-tile__media"><img src="images/art/aivazovsky-wave.webp" alt="Коллекция «Русская живопись»: «Девятый вал» — Иван Айвазовский, 1850" loading="lazy" decoding="async" srcset="images/art/aivazovsky-wave-480.webp 480w, images/art/aivazovsky-wave-800.webp 800w, images/art/aivazovsky-wave.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw"></span>
   <span class="collection-tile__title">Русская живопись</span>
   <span class="collection-tile__count">3 работы</span>
 </a><a class="collection-tile" href="catalog.html?collection=great-names">
-  <span class="collection-tile__media"><img src="images/art/klimt-kiss.webp" alt="Коллекция «Великие имена»: «Поцелуй» — Густав Климт, 1908" loading="lazy" decoding="async"></span>
+  <span class="collection-tile__media"><img src="images/art/klimt-kiss.webp" alt="Коллекция «Великие имена»: «Поцелуй» — Густав Климт, 1908" loading="lazy" decoding="async" srcset="images/art/klimt-kiss-480.webp 480w, images/art/klimt-kiss-800.webp 800w, images/art/klimt-kiss.webp 1395w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw"></span>
   <span class="collection-tile__title">Великие имена</span>
   <span class="collection-tile__count">3 работы</span>
 </a><a class="collection-tile" href="catalog.html?collection=east">
-  <span class="collection-tile__media"><img src="images/art/hokusai-wave.webp" alt="Коллекция «Восток»: «Большая волна в Канагаве» — Кацусика Хокусай, 1831" loading="lazy" decoding="async"></span>
+  <span class="collection-tile__media"><img src="images/art/hokusai-wave.webp" alt="Коллекция «Восток»: «Большая волна в Канагаве» — Кацусика Хокусай, 1831" loading="lazy" decoding="async" srcset="images/art/hokusai-wave-480.webp 480w, images/art/hokusai-wave-800.webp 800w, images/art/hokusai-wave.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw"></span>
   <span class="collection-tile__title">Восток</span>
   <span class="collection-tile__count">1 работа</span>
 </a></div>
@@ -251,7 +252,7 @@
     <span class="product-card__badge ">Хит</span>
     <button class="product-card__fav" type="button" data-fav="klimt-kiss" aria-label="Добавить «Поцелуй» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-klimt-kiss.html" aria-label="Открыть страницу работы: Поцелуй, Густав Климт">
-      <img src="images/art/klimt-kiss.webp" alt="«Поцелуй» — Густав Климт, 1908" loading="lazy" decoding="async">
+      <img src="images/art/klimt-kiss.webp" alt="«Поцелуй» — Густав Климт, 1908" loading="lazy" decoding="async" srcset="images/art/klimt-kiss-480.webp 480w, images/art/klimt-kiss-800.webp 800w, images/art/klimt-kiss.webp 1395w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -267,7 +268,7 @@
     <span class="product-card__badge ">Хит</span>
     <button class="product-card__fav" type="button" data-fav="van-gogh-starry-night" aria-label="Добавить «Звёздная ночь» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-van-gogh-starry-night.html" aria-label="Открыть страницу работы: Звёздная ночь, Винсент ван Гог">
-      <img src="images/art/van-gogh-starry-night.webp" alt="«Звёздная ночь» — Винсент ван Гог, 1889" loading="lazy" decoding="async">
+      <img src="images/art/van-gogh-starry-night.webp" alt="«Звёздная ночь» — Винсент ван Гог, 1889" loading="lazy" decoding="async" srcset="images/art/van-gogh-starry-night-480.webp 480w, images/art/van-gogh-starry-night-800.webp 800w, images/art/van-gogh-starry-night.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -283,7 +284,7 @@
     <span class="product-card__badge ">Хит</span>
     <button class="product-card__fav" type="button" data-fav="hokusai-wave" aria-label="Добавить «Большая волна в Канагаве» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-hokusai-wave.html" aria-label="Открыть страницу работы: Большая волна в Канагаве, Кацусика Хокусай">
-      <img src="images/art/hokusai-wave.webp" alt="«Большая волна в Канагаве» — Кацусика Хокусай, 1831" loading="lazy" decoding="async">
+      <img src="images/art/hokusai-wave.webp" alt="«Большая волна в Канагаве» — Кацусика Хокусай, 1831" loading="lazy" decoding="async" srcset="images/art/hokusai-wave-480.webp 480w, images/art/hokusai-wave-800.webp 800w, images/art/hokusai-wave.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -299,7 +300,7 @@
     <span class="product-card__badge ">Хит</span>
     <button class="product-card__fav" type="button" data-fav="aivazovsky-wave" aria-label="Добавить «Девятый вал» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-aivazovsky-wave.html" aria-label="Открыть страницу работы: Девятый вал, Иван Айвазовский">
-      <img src="images/art/aivazovsky-wave.webp" alt="«Девятый вал» — Иван Айвазовский, 1850" loading="lazy" decoding="async">
+      <img src="images/art/aivazovsky-wave.webp" alt="«Девятый вал» — Иван Айвазовский, 1850" loading="lazy" decoding="async" srcset="images/art/aivazovsky-wave-480.webp 480w, images/art/aivazovsky-wave-800.webp 800w, images/art/aivazovsky-wave.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -315,7 +316,7 @@
     
     <button class="product-card__fav" type="button" data-fav="vermeer-pearl" aria-label="Добавить «Девушка с жемчужной серёжкой» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-vermeer-pearl.html" aria-label="Открыть страницу работы: Девушка с жемчужной серёжкой, Ян Вермеер">
-      <img src="images/art/vermeer-pearl.webp" alt="«Девушка с жемчужной серёжкой» — Ян Вермеер, 1665" loading="lazy" decoding="async">
+      <img src="images/art/vermeer-pearl.webp" alt="«Девушка с жемчужной серёжкой» — Ян Вермеер, 1665" loading="lazy" decoding="async" srcset="images/art/vermeer-pearl-480.webp 480w, images/art/vermeer-pearl-800.webp 800w, images/art/vermeer-pearl.webp 1183w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -331,7 +332,7 @@
     <span class="product-card__badge product-card__badge--accent">Новинка</span>
     <button class="product-card__fav" type="button" data-fav="kandinsky-composition" aria-label="Добавить «Композиция VII» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-kandinsky-composition.html" aria-label="Открыть страницу работы: Композиция VII, Василий Кандинский">
-      <img src="images/art/kandinsky-composition.webp" alt="«Композиция VII» — Василий Кандинский, 1913" loading="lazy" decoding="async">
+      <img src="images/art/kandinsky-composition.webp" alt="«Композиция VII» — Василий Кандинский, 1913" loading="lazy" decoding="async" srcset="images/art/kandinsky-composition-480.webp 480w, images/art/kandinsky-composition-800.webp 800w, images/art/kandinsky-composition.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -347,7 +348,7 @@
     
     <button class="product-card__fav" type="button" data-fav="monet-water-lilies" aria-label="Добавить «Кувшинки» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-monet-water-lilies.html" aria-label="Открыть страницу работы: Кувшинки, Клод Моне">
-      <img src="images/art/monet-water-lilies.webp" alt="«Кувшинки» — Клод Моне, 1906" loading="lazy" decoding="async">
+      <img src="images/art/monet-water-lilies.webp" alt="«Кувшинки» — Клод Моне, 1906" loading="lazy" decoding="async" srcset="images/art/monet-water-lilies-480.webp 480w, images/art/monet-water-lilies-800.webp 800w, images/art/monet-water-lilies.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -363,7 +364,7 @@
     <span class="product-card__badge product-card__badge--accent">Новинка</span>
     <button class="product-card__fav" type="button" data-fav="serov-peaches" aria-label="Добавить «Девочка с персиками» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-serov-peaches.html" aria-label="Открыть страницу работы: Девочка с персиками, Валентин Серов">
-      <img src="images/art/serov-peaches.webp" alt="«Девочка с персиками» — Валентин Серов, 1887" loading="lazy" decoding="async">
+      <img src="images/art/serov-peaches.webp" alt="«Девочка с персиками» — Валентин Серов, 1887" loading="lazy" decoding="async" srcset="images/art/serov-peaches-480.webp 480w, images/art/serov-peaches-800.webp 800w, images/art/serov-peaches.webp 1244w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -393,7 +394,7 @@
       </dl>
     </div>
     <div class="print-band__art">
-      <img src="images/art/van-gogh-starry-night.webp" alt="Репродукция картины «Звёздная ночь» — Винсент ван Гог, 1889" width="1400" height="1121" loading="lazy">
+      <img src="images/art/van-gogh-starry-night.webp" alt="Репродукция картины «Звёздная ночь» — Винсент ван Гог, 1889" width="1400" height="1121" loading="lazy" srcset="images/art/van-gogh-starry-night-480.webp 480w, images/art/van-gogh-starry-night-800.webp 800w, images/art/van-gogh-starry-night.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </div>
   </div>
 </section>

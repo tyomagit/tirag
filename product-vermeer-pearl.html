@@ -29,6 +29,7 @@
 <link rel="preload" href="fonts/golos-cyrillic-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/golos-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
 <script>
 (function(){var d=document.documentElement;d.classList.add('js');var t='light';try{t=localStorage.getItem('tirag:theme')||'';if(t){try{t=JSON.parse(t);}catch(e){}}t=(t==='dark'||t==='light')?t:(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.dataset.theme=t;}catch(e){d.dataset.theme='light';}var m=document.querySelector('meta[name="theme-color"]');if(m){m.content=d.dataset.theme==='dark'?'#14120d':'#f2ece1';}})();
 </script>
@@ -191,7 +192,7 @@
     <div class="product-gallery">
       <div class="product-gallery__main">
         <div class="product-gallery__frame">
-          <img src="images/art/vermeer-pearl.webp" alt="Репродукция картины «Девушка с жемчужной серёжкой» — Ян Вермеер, 1665. Печать на хлопковой бумаге" width="1183" height="1400" data-gallery-main fetchpriority="high">
+          <img src="images/art/vermeer-pearl.webp" alt="Репродукция картины «Девушка с жемчужной серёжкой» — Ян Вермеер, 1665. Печать на хлопковой бумаге" width="1183" height="1400" data-gallery-main fetchpriority="high" srcset="images/art/vermeer-pearl-480.webp 480w, images/art/vermeer-pearl-800.webp 800w, images/art/vermeer-pearl.webp 1183w" sizes="(max-width: 980px) 92vw, 46vw">
         </div>
       </div>
       <div class="product-gallery__thumbs">
@@ -225,7 +226,7 @@
         <details class="accordion__item" open>
           <summary>О работе <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
           <div class="accordion__content"><p>Вермеер написал эту девушку около 1665 года не как портрет, а как «трони» — этюд головы, где важнее свет и поза, чем имя модели. Жемчужина здесь не украшение, а точка, которая собирает свет с левой стороны.</p><p>В репродукции ценится тёмный фон: он держит взгляд и не отвлекает от лица. Небольшой формат хорошо смотрится на полке, в узком простенке или над письменным столом, где картину видно с близкого расстояния.</p>
-            <table class="meta-table" style="margin-top:14px"><tr><th>Техника оригинала</th><td>Холст, масло</td></tr><tr><th>Размер оригинала</th><td>44,5 × 39 см</td></tr><tr><th>Оригинал</th><td>Маурицхёйс, Гаага</td></tr><tr><th>Печать</th><td>Хлопковая бумага 250 г/м², пигментные чернила, матовая поверхность</td></tr><tr><th>Рама</th><td>Дуб с матовым покрытием или чёрный алюминий, акриловое стекло с антибликовым покрытием</td></tr></table>
+            <div class="table-wrapper" role="region" aria-label="Характеристики работы" tabindex="0"><table class="meta-table" style="margin-top:14px"><tr><th>Техника оригинала</th><td>Холст, масло</td></tr><tr><th>Размер оригинала</th><td>44,5 × 39 см</td></tr><tr><th>Оригинал</th><td>Маурицхёйс, Гаага</td></tr><tr><th>Печать</th><td>Хлопковая бумага 250 г/м², пигментные чернила, матовая поверхность</td></tr><tr><th>Рама</th><td>Дуб с матовым покрытием или чёрный алюминий, акриловое стекло с антибликовым покрытием</td></tr></table></div>
           </div>
         </details>
         <details class="accordion__item">
@@ -296,7 +297,7 @@
     <span class="product-card__badge ">Хит</span>
     <button class="product-card__fav" type="button" data-fav="klimt-kiss" aria-label="Добавить «Поцелуй» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-klimt-kiss.html" aria-label="Открыть страницу работы: Поцелуй, Густав Климт">
-      <img src="images/art/klimt-kiss.webp" alt="«Поцелуй» — Густав Климт, 1908" loading="lazy" decoding="async">
+      <img src="images/art/klimt-kiss.webp" alt="«Поцелуй» — Густав Климт, 1908" loading="lazy" decoding="async" srcset="images/art/klimt-kiss-480.webp 480w, images/art/klimt-kiss-800.webp 800w, images/art/klimt-kiss.webp 1395w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -312,7 +313,7 @@
     
     <button class="product-card__fav" type="button" data-fav="botticelli-venus" aria-label="Добавить «Рождение Венеры» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-botticelli-venus.html" aria-label="Открыть страницу работы: Рождение Венеры, Сандро Боттичелли">
-      <img src="images/art/botticelli-venus.webp" alt="«Рождение Венеры» — Сандро Боттичелли, 1486" loading="lazy" decoding="async">
+      <img src="images/art/botticelli-venus.webp" alt="«Рождение Венеры» — Сандро Боттичелли, 1486" loading="lazy" decoding="async" srcset="images/art/botticelli-venus-480.webp 480w, images/art/botticelli-venus-800.webp 800w, images/art/botticelli-venus.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -328,7 +329,7 @@
     <span class="product-card__badge ">Хит</span>
     <button class="product-card__fav" type="button" data-fav="hokusai-wave" aria-label="Добавить «Большая волна в Канагаве» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-hokusai-wave.html" aria-label="Открыть страницу работы: Большая волна в Канагаве, Кацусика Хокусай">
-      <img src="images/art/hokusai-wave.webp" alt="«Большая волна в Канагаве» — Кацусика Хокусай, 1831" loading="lazy" decoding="async">
+      <img src="images/art/hokusai-wave.webp" alt="«Большая волна в Канагаве» — Кацусика Хокусай, 1831" loading="lazy" decoding="async" srcset="images/art/hokusai-wave-480.webp 480w, images/art/hokusai-wave-800.webp 800w, images/art/hokusai-wave.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">
@@ -344,7 +345,7 @@
     <span class="product-card__badge ">Хит</span>
     <button class="product-card__fav" type="button" data-fav="van-gogh-starry-night" aria-label="Добавить «Звёздная ночь» в избранное" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></button>
     <a class="product-card__frame" href="product-van-gogh-starry-night.html" aria-label="Открыть страницу работы: Звёздная ночь, Винсент ван Гог">
-      <img src="images/art/van-gogh-starry-night.webp" alt="«Звёздная ночь» — Винсент ван Гог, 1889" loading="lazy" decoding="async">
+      <img src="images/art/van-gogh-starry-night.webp" alt="«Звёздная ночь» — Винсент ван Гог, 1889" loading="lazy" decoding="async" srcset="images/art/van-gogh-starry-night-480.webp 480w, images/art/van-gogh-starry-night-800.webp 800w, images/art/van-gogh-starry-night.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
     </a>
   </div>
   <div class="product-card__info">

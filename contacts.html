@@ -29,6 +29,7 @@
 <link rel="preload" href="fonts/golos-cyrillic-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/golos-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
 <script>
 (function(){var d=document.documentElement;d.classList.add('js');var t='light';try{t=localStorage.getItem('tirag:theme')||'';if(t){try{t=JSON.parse(t);}catch(e){}}t=(t==='dark'||t==='light')?t:(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');d.dataset.theme=t;}catch(e){d.dataset.theme='light';}var m=document.querySelector('meta[name="theme-color"]');if(m){m.content=d.dataset.theme==='dark'?'#14120d':'#f2ece1';}})();
 </script>
@@ -241,7 +242,7 @@
     </div>
     <figure class="contacts-showroom__figure" data-reveal>
       <div class="contacts-showroom__frame">
-        <img src="images/art/kuindzhi-moonlight.webp" alt="Архип Куинджи. Лунная ночь на Днепре: тёмная вода, лунная дорожка и силуэты берегов" loading="lazy" decoding="async">
+        <img src="images/art/kuindzhi-moonlight.webp" alt="Архип Куинджи. Лунная ночь на Днепре: тёмная вода, лунная дорожка и силуэты берегов" loading="lazy" decoding="async" srcset="images/art/kuindzhi-moonlight-480.webp 480w, images/art/kuindzhi-moonlight-800.webp 800w, images/art/kuindzhi-moonlight.webp 1400w" sizes="(max-width: 540px) 46vw, (max-width: 760px) 46vw, (max-width: 980px) 31vw, 23vw">
       </div>
       <figcaption>В шоуруме можно сравнить, как работа смотрится при дневном и вечернем свете.</figcaption>
     </figure>
