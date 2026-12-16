@@ -64,13 +64,34 @@
       btn.setAttribute('aria-label', theme === 'dark' ? 'Переключить на светлую тему' : 'Переключить на тёмную тему');
     });
   }
+
+  function switchTheme(next, x, y) {
+    const root = document.documentElement;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const commit = function () {
+      applyTheme(next);
+      store.set('theme', next);
+    };
+    if (reduce || !document.startViewTransition) {
+      if (!reduce) {
+        root.classList.add('theme-anim');
+        window.setTimeout(function () { root.classList.remove('theme-anim'); }, 420);
+      }
+      commit();
+      return;
+    }
+    root.style.setProperty('--vt-x', Math.round(x) + 'px');
+    root.style.setProperty('--vt-y', Math.round(y) + 'px');
+    const transition = document.startViewTransition(commit);
+    if (transition && transition.finished && transition.finished.catch) transition.finished.catch(function () {});
+  }
   function initTheme() {
     applyTheme(currentTheme());
     $$('[data-theme-toggle]').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var next = currentTheme() === 'dark' ? 'light' : 'dark';
-        applyTheme(next);
-        store.set('theme', next);
+        const next = currentTheme() === 'dark' ? 'light' : 'dark';
+        const rect = btn.getBoundingClientRect();
+        switchTheme(next, rect.left + rect.width / 2, rect.top + rect.height / 2);
       });
     });
   }
@@ -706,7 +727,7 @@
   }
 
   function calculateDiscount(price, discountPercent) {
-    var percent = Number(discountPercent) || 0;
+    const percent = Number(discountPercent) || 0;
     if (typeof price !== 'number' || percent <= 0 || percent > 100) return 0;
     return Math.round(price * percent / 100);
   }
@@ -717,15 +738,15 @@
   }
 
   function getProductStatus(item) {
-    var validPrice = item && typeof item.price === 'number' && item.price > 0;
+    const validPrice = item && typeof item.price === 'number' && item.price > 0;
     if (!validPrice) return 'Цена не указана';
     return item.isAvailable ? 'В наличии' : 'Нет в наличии';
   }
 
   function createProductSummary(item) {
     if (!item) return '';
-    var status = getProductStatus(item);
-    var summary = '«' + item.title + '» — ' + formatPrice(calculateFinalPrice(item.price, item.discountPercent));
+    const status = getProductStatus(item);
+    let summary = '«' + item.title + '» — ' + formatPrice(calculateFinalPrice(item.price, item.discountPercent));
     if (item.discountPercent > 0) {
       summary += ' со скидкой ' + item.discountPercent + '%' + (item.promoCode ? ' по промокоду ' + item.promoCode : '');
     }
@@ -733,11 +754,11 @@
   }
 
   function initProductSummary() {
-    var item = window.SHOP_PRODUCT;
+    const item = window.SHOP_PRODUCT;
     if (!item) return;
 
-    var message = $('.js-message');
-    var output = $('.product-output');
+    const message = $('.js-message');
+    const output = $('.product-output');
     if (message) message.textContent = 'Каталог обновлён: ' + PRODUCTS.length + ' работ в наличии.';
     if (output) output.textContent = createProductSummary(item);
 
