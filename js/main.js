@@ -237,6 +237,9 @@
       el.textContent = count;
       el.hidden = count === 0;
     });
+    $$('[data-cart-open].icon-btn').forEach(function (btn) {
+      btn.setAttribute('aria-label', count > 0 ? 'Открыть корзину, товаров: ' + count : 'Открыть корзину');
+    });
   }
 
   /* ---------- toast ---------- */
@@ -306,7 +309,7 @@
       '<img src="' + p.image + '" alt="' + esc(p.alt) + '" loading="lazy" decoding="async"></a>' +
       '<button class="product-card__quick" type="button" data-quick-view="' + p.slug + '">Быстрый просмотр</button></div>' +
       '<div class="product-card__info"><p class="product-card__meta">' + esc(p.artist) + ' · ' + esc(p.year) + '</p>' +
-      '<h3 class="product-card__title"><a href="' + p.url + '">' + esc(p.title) + '</a></h3>' +
+      '<h2 class="product-card__title"><a href="' + p.url + '">' + esc(p.title) + '</a></h2>' +
       '<div class="product-card__bottom"><p class="product-card__price"><small>от</small>' + money(p.priceMin) + '</p>' +
       '<span class="product-card__rating">' + icon('star') + String(p.rating).replace('.', ',') + '</span></div></div></article>';
   }

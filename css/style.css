@@ -1306,6 +1306,8 @@ html[data-theme="dark"] .mobile-menu__theme .icon--moon { display: none; }
 .summary__total span { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 .summary__total b { font-family: var(--serif); font-size: 2.1rem; font-weight: 500; line-height: 1; }
 .summary .btn { width: 100%; }
+.promo-form .btn { width: auto; }
+.promo-form .field__input { min-width: 0; }
 .summary__note { margin-top: 14px; font-size: 10.5px; line-height: 1.55; color: var(--muted); text-align: center; }
 .cart-aside__perks { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
 .cart-aside__perks li { display: flex; gap: 10px; align-items: flex-start; font-size: 12px; color: var(--muted); line-height: 1.5; }
@@ -3672,9 +3674,9 @@ html[data-theme="dark"] .to-top:hover { color: #1d1d1f; }
 /* ---------- Иконки в контактных строках ---------- */
 .footer-line { display: flex; align-items: flex-start; gap: 7px; }
 .footer-line .icon { width: 13px; height: 13px; color: var(--muted); flex: none; margin-top: 2px; }
-.footer-phone.footer-line .icon, .footer-mail.footer-line .icon { margin-top: 4px; }
-.footer-phone.footer-line, .footer-mail.footer-line { align-items: flex-start; }
-.footer-mail.footer-line { margin-top: 5px; }
+.footer-phone.footer-line .icon, .footer-mail.footer-line .icon { margin-top: 0; }
+.footer-phone.footer-line, .footer-mail.footer-line { align-items: center; min-height: 28px; padding-block: 3px; }
+.footer-mail.footer-line { margin-top: 4px; }
 .footer-address { display: flex; flex-direction: column; gap: 4px; }
 .footer-address .footer-line span { max-width: 26ch; }
 .mobile-menu__foot .footer-line { display: flex; align-items: flex-start; gap: 8px; margin-top: 8px; max-width: 32ch; }
