@@ -3729,3 +3729,41 @@ html.theme-anim *::after {
   ::view-transition-new(root) { animation: none !important; }
   html.theme-anim * { transition: none !important; }
 }
+
+/* ---------- Главная: фрагменты, отзывы, шоурум, вопросы ---------- */
+.stars .icon--empty { color: var(--line-strong); }
+.home-fragments__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 26px); margin-top: clamp(24px, 3vw, 36px); }
+.fragment-card { margin: 0; }
+.fragment-card__media { display: block; background: var(--paper-2); overflow: hidden; }
+.fragment-card__media img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+.fragment-card__cap { margin-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
+.fragment-card__cap a { font-weight: 500; color: var(--ink); }
+.fragment-card__cap a:hover { color: var(--accent); }
+.fragment-card__cap span { color: var(--muted); font-size: 11.5px; }
+.home-reviews .reviews-grid { margin-top: clamp(24px, 3vw, 36px); }
+.home-showroom__grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(24px, 4vw, 56px); margin-top: clamp(24px, 3vw, 36px); align-items: start; }
+.home-showroom__facts { margin: 0; border-top: 1px solid var(--line); }
+.home-showroom__facts > div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.home-showroom__facts dt { padding-top: 2px; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.home-showroom__facts dd { margin: 0; font-size: 14px; line-height: 1.55; color: var(--ink); }
+.home-showroom__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.home-showroom__map { height: 380px; border: 1px solid var(--line); background: var(--paper-2); overflow: hidden; }
+.home-showroom__map iframe { display: block; width: 100%; height: 100%; border: 0; }
+.home-faq__grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.home-faq__intro .lead { margin-top: 16px; max-width: 40ch; }
+.home-faq__intro .link-arrow { margin-top: 22px; }
+.home-faq__list { border-top: 1px solid var(--line); }
+.contacts-map__frame { height: clamp(340px, 46vw, 520px); border: 1px solid var(--line); background: var(--paper-2); overflow: hidden; }
+.contacts-map__frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+@media (max-width: 900px) {
+  .home-showroom__grid, .home-faq__grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .home-fragments__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .home-showroom__map { height: 320px; }
+  .fragment-card__cap { font-size: 12px; }
+}
+@media (max-width: 540px) {
+  .home-showroom__facts > div { grid-template-columns: 80px minmax(0, 1fr); gap: 12px; }
+  .contacts-map__frame { height: 320px; }
+}
