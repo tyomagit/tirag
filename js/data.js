@@ -797,3 +797,19 @@ window.TIRAG = {
     }
   }
 };
+
+/* Объект товара для сводки по каталогу и расчётов (практика №15) */
+const product = {
+  id: 1,
+  slug: 'klimt-kiss',
+  title: 'Поцелуй',
+  artist: 'Густав Климт',
+  year: 1908,
+  category: 'Великие имена',
+  price: 2990,
+  discountPercent: 10,
+  promoCode: 'TIRAGE10',
+  rating: 4.7,
+  isAvailable: true
+};
+window.SHOP_PRODUCT = product;

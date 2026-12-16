@@ -3697,3 +3697,16 @@ html[data-theme="dark"] .to-top:hover { color: #1d1d1f; }
 .about-values__card h3 { margin-top: 10px; }
 .contacts-showroom__fact dt { display: flex; align-items: center; gap: 7px; }
 .contacts-showroom__fact dt .icon { width: 14px; height: 14px; color: var(--muted); flex: none; }
+
+/* ---------- Сводка по каталогу (данные из JavaScript) ---------- */
+.catalog-summary { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--paper-2); }
+.catalog-summary__inner { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; padding: 13px 0; }
+.catalog-summary__label { flex: none; margin: 0; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.catalog-summary__message { margin: 0; font-size: 13px; color: var(--ink); }
+.catalog-summary__offer { margin: 0; font-size: 13px; color: var(--muted); }
+.catalog-summary__offer:empty { display: none; }
+@media (max-width: 760px) {
+  .catalog-summary__inner { gap: 3px 14px; padding: 11px 0; }
+  .catalog-summary__label { flex-basis: 100%; font-size: 10px; }
+  .catalog-summary__message, .catalog-summary__offer { flex-basis: 100%; }
+}
