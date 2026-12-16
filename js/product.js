@@ -68,6 +68,8 @@
   document.querySelectorAll('[data-gallery]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       if (!mainImg) return;
+      mainImg.removeAttribute('srcset');
+      mainImg.removeAttribute('sizes');
       mainImg.src = btn.getAttribute('data-gallery');
       mainImg.alt = btn.getAttribute('data-gallery').indexOf('-detail') > -1
         ? 'Фрагмент репродукции «' + product.title + '»'
