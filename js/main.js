@@ -698,6 +698,57 @@
     }
   }
 
+
+  /* ---------- Товар, цены и скидки (практика №15) ---------- */
+  function formatPrice(price) {
+    if (typeof price !== 'number' || !isFinite(price) || price < 0) return 'Цена не указана';
+    return money(price);
+  }
+
+  function calculateDiscount(price, discountPercent) {
+    var percent = Number(discountPercent) || 0;
+    if (typeof price !== 'number' || percent <= 0 || percent > 100) return 0;
+    return Math.round(price * percent / 100);
+  }
+
+  function calculateFinalPrice(price, discountPercent) {
+    if (typeof price !== 'number' || price < 0) return 0;
+    return Math.max(0, price - calculateDiscount(price, discountPercent));
+  }
+
+  function getProductStatus(item) {
+    var validPrice = item && typeof item.price === 'number' && item.price > 0;
+    if (!validPrice) return 'Цена не указана';
+    return item.isAvailable ? 'В наличии' : 'Нет в наличии';
+  }
+
+  function createProductSummary(item) {
+    if (!item) return '';
+    var status = getProductStatus(item);
+    var summary = '«' + item.title + '» — ' + formatPrice(calculateFinalPrice(item.price, item.discountPercent));
+    if (item.discountPercent > 0) {
+      summary += ' со скидкой ' + item.discountPercent + '%' + (item.promoCode ? ' по промокоду ' + item.promoCode : '');
+    }
+    return summary + '. ' + status + '.';
+  }
+
+  function initProductSummary() {
+    var item = window.SHOP_PRODUCT;
+    if (!item) return;
+
+    var message = $('.js-message');
+    var output = $('.product-output');
+    if (message) message.textContent = 'Каталог обновлён: ' + PRODUCTS.length + ' работ в наличии.';
+    if (output) output.textContent = createProductSummary(item);
+
+    console.log('Товар:', item);
+    console.log('Цена без скидки:', formatPrice(item.price));
+    console.log('Скидка ' + item.discountPercent + '%:', formatPrice(calculateDiscount(item.price, item.discountPercent)));
+    console.log('Цена со скидкой:', formatPrice(calculateFinalPrice(item.price, item.discountPercent)));
+    console.log('Статус:', getProductStatus(item));
+    console.log('Краткое описание:', createProductSummary(item));
+  }
+
   /* ---------- init ---------- */
   function init() {
     initTheme();
@@ -712,6 +763,7 @@
     initContactForm();
     initReveal();
     initMobileBarState();
+    initProductSummary();
     document.dispatchEvent(new CustomEvent('tirag:ready'));
   }
 
@@ -759,6 +811,15 @@
     renderCartDrawer: renderCartDrawer,
     updateCartBadges: updateCartBadges,
     updateFavCounters: syncFavs
+  };
+
+  window.TIRAG_JS = {
+    product: window.SHOP_PRODUCT || null,
+    formatPrice: formatPrice,
+    calculateDiscount: calculateDiscount,
+    calculateFinalPrice: calculateFinalPrice,
+    getProductStatus: getProductStatus,
+    createProductSummary: createProductSummary
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
