@@ -3710,3 +3710,22 @@ html[data-theme="dark"] .to-top:hover { color: #1d1d1f; }
   .catalog-summary__label { flex-basis: 100%; font-size: 10px; }
   .catalog-summary__message, .catalog-summary__offer { flex-basis: 100%; }
 }
+
+/* ---------- Анимация смены темы ---------- */
+::view-transition-old(root),
+::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 2; animation: theme-reveal 0.5s cubic-bezier(0.4, 0, 0.2, 1) both; }
+@keyframes theme-reveal {
+  from { clip-path: circle(0% at var(--vt-x, 50%) var(--vt-y, 50%)); }
+  to { clip-path: circle(150vmax at var(--vt-x, 50%) var(--vt-y, 50%)); }
+}
+html.theme-anim *,
+html.theme-anim *::before,
+html.theme-anim *::after {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, fill 0.35s ease, stroke 0.35s ease, box-shadow 0.35s ease !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-new(root) { animation: none !important; }
+  html.theme-anim * { transition: none !important; }
+}
