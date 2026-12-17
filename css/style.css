@@ -3767,3 +3767,137 @@ html.theme-anim *::after {
   .home-showroom__facts > div { grid-template-columns: 80px minmax(0, 1fr); gap: 12px; }
   .contacts-map__frame { height: 320px; }
 }
+
+/* ==========================================================================
+   Футер: финальная раскладка
+   DOM-порядок: бренд → Магазин → Каталог → Покупателям → Связь.
+   >980px: бренд + 4 колонки; ≤980px: 2×2 (бренд на всю ширину сверху);
+   ≤760px: бренд по центру; ≤540px: те же 2 колонки.
+   ========================================================================== */
+.footer-grid {
+  grid-template-columns: minmax(0, 1.2fr) repeat(4, minmax(0, 0.8fr));
+  align-items: start;
+  gap: clamp(22px, 2.6vw, 44px);
+  padding-bottom: 28px;
+}
+.footer-brand { grid-column: auto; min-width: 0; text-align: left; }
+.footer-brand .logo { justify-content: flex-start; }
+.footer-col { min-width: 0; text-align: left; }
+
+/* «Связь»: адрес → телефон → часы → почта → соцсети */
+.footer-col--contacts {
+  display: block;
+  grid-column: auto;
+  padding-top: 0;
+  border-top: 0;
+  align-items: initial;
+  gap: normal;
+  text-align: left;
+}
+.footer-col--contacts .footer-col__title { grid-column: auto; margin-bottom: 10px; }
+.footer-contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+}
+.footer-contacts .footer-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+.footer-contacts .footer-line > span { min-width: 0; overflow-wrap: anywhere; }
+.footer-contacts .footer-line .icon {
+  width: 13px;
+  height: 13px;
+  flex: none;
+  margin-top: 2px;
+  color: var(--muted);
+}
+.footer-contacts .footer-address,
+.footer-contacts .footer-hours {
+  display: flex;
+  flex-direction: row;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.footer-contacts .footer-phone,
+.footer-contacts .footer-mail {
+  display: flex;
+  align-items: center;
+  min-height: 0;
+  padding-block: 0;
+}
+.footer-contacts .footer-phone {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--ink);
+  transition: color 0.2s;
+}
+.footer-contacts .footer-mail {
+  margin-top: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+  border-bottom: 0;
+  transition: color 0.2s;
+}
+.footer-contacts .footer-phone:hover,
+.footer-contacts .footer-mail:hover { color: var(--accent); }
+.footer-contacts .footer-phone .icon,
+.footer-contacts .footer-mail .icon { margin-top: 0; }
+.footer-contacts .footer-social {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+.footer-contacts .footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  color: var(--muted);
+}
+.footer-contacts .footer-social a:hover { color: var(--accent); }
+.footer-contacts .footer-social .icon { width: 16px; height: 16px; }
+
+@media (max-width: 1120px) and (min-width: 981px) {
+  .footer-grid { gap: 20px; }
+}
+
+@media (max-width: 980px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 20px;
+    align-items: start;
+  }
+  .footer-brand { grid-column: 1 / -1; text-align: left; }
+  .footer-brand .logo { justify-content: flex-start; }
+  .footer-col--contacts { display: block; grid-column: auto; padding-top: 0; border-top: 0; }
+  .footer-contacts { gap: 8px; }
+  .footer-bottom { row-gap: 12px; }
+}
+
+@media (max-width: 760px) {
+  .footer-brand { text-align: center; }
+  .footer-brand .logo { justify-content: center; }
+  .footer-brand__text { margin-inline: auto; }
+}
+
+@media (max-width: 540px) {
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-contacts .footer-phone { font-size: 15px; }
+  .footer-contacts .footer-social a { width: 28px; height: 28px; }
+}
+

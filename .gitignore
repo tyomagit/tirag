@@ -2,3 +2,7 @@ node_modules
 .DS_Store
 react-src/node_modules/
 react-src/dist/
+
+# Word lock/temp files
+~$*
+backend/backend
