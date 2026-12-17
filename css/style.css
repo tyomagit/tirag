@@ -3836,9 +3836,9 @@ html.theme-anim *::after {
   padding-block: 0;
 }
 .footer-contacts .footer-phone {
-  font-size: 16px;
+  font-size: 12px;
   font-weight: 500;
-  line-height: 1.3;
+  line-height: 1.5;
   color: var(--ink);
   transition: color 0.2s;
 }
@@ -3897,7 +3897,7 @@ html.theme-anim *::after {
 @media (max-width: 540px) {
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
   .footer-brand { grid-column: 1 / -1; }
-  .footer-contacts .footer-phone { font-size: 15px; }
+  .footer-contacts .footer-phone { font-size: 12px; }
   .footer-contacts .footer-social a { width: 28px; height: 28px; }
 }
 
