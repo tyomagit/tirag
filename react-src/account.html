@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f1ec">
+  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="Личный кабинет ОТТИСК: профиль, заказы, избранное и отзывы. Данные хранятся в вашем браузере.">
+  <title>Личный кабинет | ОТТИСК</title>
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var t = 'light';
+      try {
+        var raw = localStorage.getItem('ottisk:theme');
+        if (raw) { try { raw = JSON.parse(raw); } catch (e) {} }
+        t = (raw === 'dark' || raw === 'light') ? raw : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch (e) {}
+      d.dataset.theme = t;
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.content = t === 'dark' ? '#101114' : '#f2f1ec';
+    })();
+  </script>
+</head>
+<body>
+  <div id="root" data-page="account"></div>
+  <script src="js/data.js"></script>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
