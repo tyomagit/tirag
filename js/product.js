@@ -1,7 +1,7 @@
-/* ТИРАЖ — страница работы: цена, размер, рама, отзывы */
+/* ОТТИСК — страница работы: цена, размер, рама, отзывы */
 (function () {
   'use strict';
-  var UI = window.TIRAGUI;
+  var UI = window.OTTISKUI;
   var root = document.querySelector('[data-product-info]');
   if (!root) return;
   var slug = root.getAttribute('data-slug');

@@ -1,7 +1,7 @@
-/* ТИРАЖ — оформление заказа */
+/* ОТТИСК — оформление заказа */
 (function () {
   'use strict';
-  var UI = window.TIRAGUI;
+  var UI = window.OTTISKUI;
   var page = document.querySelector('[data-checkout-page]');
   if (!page) return;
   if (!UI.getCart().length) { location.replace('cart.html'); return; }
