@@ -1,7 +1,7 @@
-/* ТИРАЖ — страница корзины */
+/* ОТТИСК — страница корзины */
 (function () {
   'use strict';
-  var UI = window.TIRAGUI;
+  var UI = window.OTTISKUI;
   var listEl = document.querySelector('[data-cart-list]');
   if (!listEl) return;
   var emptyEl = document.querySelector('[data-cart-empty]');
@@ -83,5 +83,5 @@
   }
 
   render();
-  document.addEventListener('tirag:cart', render);
+  document.addEventListener('ottisk:cart', render);
 })();

@@ -100,7 +100,7 @@
 
 /* 01-base.css */
 /* ==========================================================================
-   ТИРАЖ — музейные репродукции и постеры
+   ОТТИСК — музейные репродукции и постеры
    Дизайн-система: бумага, типографика, компоненты
    ========================================================================== */
 
@@ -1542,7 +1542,7 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
 
 /* 04-info-pages.css */
 /* ==========================================================================
-   ТИРАЖ — 04-info-pages.css
+   ОТТИСК — 04-info-pages.css
    Стили внутренних страниц: «О нас», «Доставка и оплата», «Контакты»,
    «Правовая информация». Базовые компоненты (.section, .page-head, .btn,
    .steps, .editorial, .faq, .info-card, .contact-form, .prose) — в 01–03.
@@ -2503,7 +2503,7 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
   :root { --header-h: 66px; }
   .primary-nav { display: none; }
   .burger { display: flex; }
-  .icon-btn--theme, [data-fav-link] { display: none; }
+  .icon-btn--theme, [data-fav-link], [data-account-link] { display: none; }
   .site-header__inner { min-height: 66px; }
   .announce__links { display: none; }
   .announce__inner { justify-content: center; }
@@ -2665,7 +2665,7 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
 
 /* 10-printroom.css */
 /* ==========================================================================
-   ТИРАЖ — направление «типография»: гротеск, монопространственные метки,
+   ОТТИСК — направление «типография»: гротеск, монопространственные метки,
    холодная бумага, кобальтовый акцент. Перекрывает 01–05.
    ========================================================================== */
 
@@ -3153,7 +3153,7 @@ h3.display { font-size: clamp(1.35rem, 2.2vw, 2rem); }
 
 /* 20-retail.css */
 /* ==========================================================================
-   ТИРАЖ — ретейл-минимализм. Перекрывает 10-printroom.
+   ОТТИСК — ретейл-минимализм. Перекрывает 10-printroom.
    Спокойная типографика, один акцент (ссылки), изображение как интерфейс.
    ========================================================================== */
 
@@ -3629,7 +3629,7 @@ html.js [data-reveal] { opacity: 1 !important; transform: none !important; trans
 /* ---------- Логотип: регистрационный знак ---------- */
 .logo { display: inline-flex; align-items: center; gap: 9px; }
 .logo__mark { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; background: none; border-radius: 0; flex: none; }
-.logo__mark .logo-icon { width: 20px; height: 20px; stroke-width: 1.4; color: var(--ink); }
+.logo__mark .logo-icon { width: 20px; height: 20px; stroke-width: 2; color: var(--ink); }
 .logo--footer { gap: 8px; }
 .logo--footer .logo__mark, .logo--footer .logo__mark .logo-icon { width: 18px; height: 18px; }
 @media (max-width: 540px) {

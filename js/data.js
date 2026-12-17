@@ -1,10 +1,10 @@
-/* Данные каталога «ТИРАЖ» */
-window.TIRAG = {
+/* Данные каталога «ОТТИСК» */
+window.OTTISK = {
   "site": {
-    "name": "ТИРАЖ",
+    "name": "ОТТИСК",
     "url": "https://tyomagit.github.io/tirag/",
     "phone": "+7 495 123-45-67",
-    "email": "hello@tirag.ru",
+    "email": "hello@ottisk.ru",
     "freeShipping": 5000,
     "shippingCost": {
       "courier": 390,
@@ -770,10 +770,10 @@ window.TIRAG = {
     }
   ],
   "promo": {
-    "TIRAGE10": {
+    "OTTISK10": {
       "type": "percent",
       "value": 10,
-      "label": "TIRAGE10",
+      "label": "OTTISK10",
       "hint": "−10% на первый заказ"
     },
     "MUZEI15": {
@@ -808,7 +808,7 @@ const product = {
   category: 'Великие имена',
   price: 2990,
   discountPercent: 10,
-  promoCode: 'TIRAGE10',
+  promoCode: 'OTTISK10',
   rating: 4.7,
   isAvailable: true
 };

@@ -1,7 +1,7 @@
-/* ТИРАЖ — каталог: фильтры, сортировка, счётчик */
+/* ОТТИСК — каталог: фильтры, сортировка, счётчик */
 (function () {
   'use strict';
-  var UI = window.TIRAGUI;
+  var UI = window.OTTISKUI;
   var grid = document.querySelector('[data-catalog-grid]');
   if (!grid) return;
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.product-card'));

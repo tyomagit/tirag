@@ -1,8 +1,8 @@
-/* ТИРАЖ — общий слой: тема, избранное, корзина, поиск, модальные окна, формы */
+/* ОТТИСК — общий слой: тема, избранное, корзина, поиск, модальные окна, формы */
 (function () {
   'use strict';
 
-  var DATA = window.TIRAG || { products: [], sizes: [], frames: [], promo: {}, site: {} };
+  var DATA = window.OTTISK || { products: [], sizes: [], frames: [], promo: {}, site: {} };
   var PRODUCTS = DATA.products || [];
   var SIZES = DATA.sizes || [];
   var FRAMES = DATA.frames || [];
@@ -40,15 +40,15 @@
   var store = {
     get: function (key, fallback) {
       try {
-        var raw = localStorage.getItem('tirag:' + key);
+        var raw = localStorage.getItem('ottisk:' + key);
         return raw ? JSON.parse(raw) : fallback;
       } catch (e) { return fallback; }
     },
     set: function (key, value) {
-      try { localStorage.setItem('tirag:' + key, JSON.stringify(value)); } catch (e) {}
+      try { localStorage.setItem('ottisk:' + key, JSON.stringify(value)); } catch (e) {}
     },
     del: function (key) {
-      try { localStorage.removeItem('tirag:' + key); } catch (e) {}
+      try { localStorage.removeItem('ottisk:' + key); } catch (e) {}
     }
   };
 
@@ -105,7 +105,7 @@
   function saveFavs(list) {
     store.set('favorites', list);
     syncFavs();
-    document.dispatchEvent(new CustomEvent('tirag:favorites'));
+    document.dispatchEvent(new CustomEvent('ottisk:favorites'));
   }
   function toggleFav(slug) {
     var list = getFavs();
@@ -161,7 +161,7 @@
   function saveCart(list) {
     store.set('cart', list);
     updateCartBadges();
-    document.dispatchEvent(new CustomEvent('tirag:cart'));
+    document.dispatchEvent(new CustomEvent('ottisk:cart'));
     renderCartDrawer();
   }
   function cartCount() {
@@ -200,7 +200,7 @@
     store.del('cart');
     store.del('promo');
     updateCartBadges();
-    document.dispatchEvent(new CustomEvent('tirag:cart'));
+    document.dispatchEvent(new CustomEvent('ottisk:cart'));
     renderCartDrawer();
   }
   function subtotal() {
@@ -457,7 +457,7 @@
   }
   function orderNumber() {
     var n = Math.floor(10000 + Math.random() * 89999);
-    return 'TR-' + new Date().getFullYear() + '-' + n;
+    return 'OT-' + new Date().getFullYear() + '-' + n;
   }
   function openSuccess(html) {
     var modal = $('[data-modal="order-success"]');
@@ -659,8 +659,8 @@
 
     window.addEventListener('storage', function (e) {
       if (!e.key) return;
-      if (e.key === 'tirag:cart') { updateCartBadges(); renderCartDrawer(); document.dispatchEvent(new CustomEvent('tirag:cart')); }
-      if (e.key === 'tirag:favorites') { syncFavs(); document.dispatchEvent(new CustomEvent('tirag:favorites')); }
+      if (e.key === 'ottisk:cart') { updateCartBadges(); renderCartDrawer(); document.dispatchEvent(new CustomEvent('ottisk:cart')); }
+      if (e.key === 'ottisk:favorites') { syncFavs(); document.dispatchEvent(new CustomEvent('ottisk:favorites')); }
     });
 
     var searchInput = $('[data-search-input]');
@@ -785,10 +785,10 @@
     initReveal();
     initMobileBarState();
     initProductSummary();
-    document.dispatchEvent(new CustomEvent('tirag:ready'));
+    document.dispatchEvent(new CustomEvent('ottisk:ready'));
   }
 
-  window.TIRAGUI = {
+  window.OTTISKUI = {
     data: DATA,
     productsBySlug: productsBySlug,
     money: money,
@@ -834,7 +834,7 @@
     updateFavCounters: syncFavs
   };
 
-  window.TIRAG_JS = {
+  window.OTTISK_JS = {
     product: window.SHOP_PRODUCT || null,
     formatPrice: formatPrice,
     calculateDiscount: calculateDiscount,
