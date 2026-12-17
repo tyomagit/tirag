@@ -11,8 +11,9 @@ function addHeadLink(rel, href, type) {
   document.head.appendChild(link);
 }
 
-addHeadLink('icon', 'images/favicon.svg', 'image/svg+xml');
-addHeadLink('apple-touch-icon', 'images/apple-touch-icon.png');
+addHeadLink('icon', 'favicon.ico', 'image/x-icon');
+addHeadLink('icon', 'images/favicon-ottisk.svg', 'image/svg+xml');
+addHeadLink('apple-touch-icon', 'images/apple-touch-icon-ottisk.png');
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

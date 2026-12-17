@@ -186,10 +186,10 @@
 ├── images/
 │   ├── art/                     # репродукции, 3 фрагмента на работу и варианты 480/800 (WebP)
 │   ├── og/                      # Open Graph-обложки
-│   ├── og.jpg · preview.jpg · favicon.svg · apple-touch-icon.png
+│   ├── og.jpg · preview.jpg · favicon-ottisk.svg · apple-touch-icon-ottisk.png
 ├── lighthouse/                  # отчёты Lighthouse и методика проверки
 ├── docs/                        # вывод консоли, скриншот сводки, ответы (MD + DOCX)
-├── robots.txt · sitemap.xml · .nojekyll
+├── favicon.ico · robots.txt · sitemap.xml · .nojekyll
 ├── DESIGN.md                    # визуальная система и токены
 └── README.md
 ```
