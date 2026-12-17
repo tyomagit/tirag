@@ -1489,8 +1489,16 @@ ul, ol {
 
 .acc-footer__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.8fr) minmax(0, 0.85fr) minmax(0, 1.1fr);
-  gap: clamp(24px, 4vw, 52px);
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.9fr) minmax(0, 0.9fr) minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: clamp(22px, 3.2vw, 46px);
+}
+
+.acc-footer__brand {
+  min-width: 0;
+}
+
+.acc-footer__brand .logo {
+  display: inline-flex;
 }
 
 .acc-footer__brand p {
@@ -1501,8 +1509,13 @@ ul, ol {
   color: var(--muted);
 }
 
+.acc-footer__contact {
+  min-width: 0;
+}
+
 .acc-socials {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   margin-top: 16px;
 }
@@ -1561,14 +1574,24 @@ ul, ol {
   gap: 8px;
 }
 
+.acc-footer__contacts li {
+  min-width: 0;
+}
+
 .acc-footer__contacts a,
 .acc-footer__contacts li > span {
   display: inline-flex;
   align-items: flex-start;
   gap: 8px;
+  min-width: 0;
   font-size: 12.5px;
   line-height: 1.45;
   color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+
+.acc-footer__contacts .acc-nowrap {
+  white-space: nowrap;
 }
 
 .acc-footer__contacts .icon {
@@ -1698,6 +1721,10 @@ html.theme-anim *::after {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px 36px;
   }
+
+  .acc-footer__brand {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 980px) {
@@ -1765,7 +1792,7 @@ html.theme-anim *::after {
   }
 
   .acc-footer {
-    margin-bottom: 64px;
+    margin-bottom: calc(68px + env(safe-area-inset-bottom));
   }
 
   .acc-mobilebar {
@@ -1897,12 +1924,20 @@ html.theme-anim *::after {
   }
 
   .acc-footer__grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 26px 22px;
   }
 
   .acc-footer__brand {
     grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .acc-footer__brand p {
+    max-width: 34ch;
   }
 }
 
@@ -1953,7 +1988,8 @@ html.theme-anim *::after {
   }
 
   .acc-footer__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 18px;
   }
 
   .acc-footer__bottom {
