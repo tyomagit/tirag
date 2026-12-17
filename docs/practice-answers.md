@@ -1,6 +1,6 @@
 # Ответы на вопросы для самопроверки — практики №12–15
 
-Ответы привязаны к проекту «ОТТИСК» (репозиторий [tyomagit/tirag](https://github.com/tyomagit/tirag), сайт [tyomagit.github.io/tirag](https://tyomagit.github.io/tirag/)). Вопросы взяты из методических указаний к практикам №12–15.
+Ответы привязаны к проекту «ОТТИСК» (репозиторий [tyomagit/tirag](https://github.com/tyomagit/tirag), сайт [tyomagit.github.io/tirag](https://tyomagit.github.io/tirag/)). Вопросы взяты из методических указаний к практикам №12–15. Личный кабинет и избранное переписаны на React (React 19 + Vite), основной сайт — статический и опубликован на GitHub Pages.
 
 ## Практика №12. Адаптивная вёрстка
 
